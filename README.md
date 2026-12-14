@@ -1,6 +1,6 @@
 # Compliant Vehicle Suspension with an Integrated Watt Linkage
 
-**MA 318 course project · Autodesk Fusion 360 · FEA · Fabricated prototype**
+**ME 318 course project · Autodesk Fusion 360 · FEA · Fabricated prototype**
 
 A vehicle suspension linkage concept designed to retain useful in-plane compliance while managing out-of-plane deformation. Four-bar and six-bar configurations were modeled and evaluated; a Watt linkage oriented perpendicular to the primary plane was explored with spring and damper elements.
 
